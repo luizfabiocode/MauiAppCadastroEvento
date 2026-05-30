@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppCadastroEvento.MainPage"
+    BackgroundColor="#F5F5F5">
+
+    <ScrollView>
+
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="20">
+
+            <Label
+                Text="Cadastro de Eventos"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Frame
+                Padding="20"
+                CornerRadius="15"
+                HasShadow="True"
+                BackgroundColor="White">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Entry
+                        x:Name="NomeEntry"
+                        Placeholder="Nome do evento" />
+
+                    <DatePicker
+                        x:Name="DataInicioPicker"
+                        Format="dd/MM/yyyy" />
+
+                    <DatePicker
+                        x:Name="DataFimPicker"
+                        Format="dd/MM/yyyy" />
+
+                    <Entry
+                        x:Name="ParticipantesEntry"
+                        Placeholder="Número de participantes"
+                        Keyboard="Numeric" />
+
+                    <Entry
+                        x:Name="LocalEntry"
+                        Placeholder="Local do evento" />
+
+                    <Entry
+                        x:Name="CustoEntry"
+                        Placeholder="Custo por participante"
+                        Keyboard="Numeric" />
+
+                    <Button
+                        x:Name="CalcularEventoButton"
+                        Text="Calcular Evento"
+                        BackgroundColor="#512BD4"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        HeightRequest="50" />
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <Label
+                x:Name="ResumoLabel"
+                FontSize="16"
+                LineBreakMode="WordWrap" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
